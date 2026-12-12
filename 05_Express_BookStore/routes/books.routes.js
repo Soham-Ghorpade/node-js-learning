@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const controllers = require('../controllers/books.controllers')
+const controllers = require('../controllers/book.controller')
 
 router.get("/",controllers.getAllBooks)
 

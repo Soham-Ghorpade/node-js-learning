@@ -1,3 +1,5 @@
+require("dotenv/config")
+
 const express = require('express');
 const bookRouter = require('./routes/books.routes')
 const app = express();
